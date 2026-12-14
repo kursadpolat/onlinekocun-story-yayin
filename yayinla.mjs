@@ -94,7 +94,7 @@ function icerikSec() {
   const onceki = durum[TUR].find(k => k.tarih === tarih && k.slot === slot);
   if (onceki) { console.log(`${tarih} ${TUR} slot ${slot} zaten paylaşıldı (${onceki.id}), çıkılıyor.`); process.exit(0); }
   const bitti = new Set(durum[TUR].map(k => k.id));
-  const sira = kuyruk.find(s => !bitti.has(s.id));
+  const sira = kuyruk.find(s => !bitti.has(s.id) && !s.beklet); // beklet: neden metni; öğe kuyrukta kalır, atlanır
   if (!sira) { console.log('Kuyruk bitti, paylaşılacak içerik kalmadı.'); process.exit(0); }
   return sira;
 }
