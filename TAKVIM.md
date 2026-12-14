@@ -1050,3 +1050,5 @@ Not (2026-11-21): reel ve karusel altyazılarına soru sonrası, hashtag öncesi
 Not (2026-11-27): reel kuyruğu "gerçek an" öne gelecek şekilde yeniden sıralandı (paylaşılan 46 yerinde, sonra A,A,B,A,C deseni; silme yok). Rapor: siralama-2026-11-27.md, yedek: kuyruk-reel.yedek-2026-11-27.json.
 
 Not (2026-12-15): reel her günden Sal/Per/Paz düzenine indi; diğer günlerde tetiklense de paylaşım ve kuyruk ilerlemesi olmaz. Yukarıdaki reel tarihleri bu yüzden geçersizdir, sıra aynıdır.
+
+Not (2026-12-15): kuyruk öğelerinde `beklet` alanı varsa öğe atlanır (neden metni içinde). Görselinde "7 gün ücretsiz", eski tarih/fiyat ya da ** işareti olanlar bekletildi; düzeltilince alan kaldırılır. Temiz kalan: 31 reel, 123 karusel.
