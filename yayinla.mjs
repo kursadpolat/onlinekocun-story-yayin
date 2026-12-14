@@ -1,5 +1,5 @@
 // OnlineKoçun — Instagram otomatik yayıncı (resmi Graph API / Content Publishing)
-// Türler: story (günde 3 set), reel (günde 1), karusel (günde 1). Takvim TAKVIM.md'de.
+// Türler: story (günde 3 set), reel (Sal/Per/Paz), karusel (Pzt/Çar/Cum). Takvim TAKVIM.md'de.
 // Kullanım:
 //   node yayinla.mjs --tur=story --slot=0|1|2   → o günün o slotundaki içeriği paylaşır
 //   node yayinla.mjs --tur=reel --kuru           → paylaşmadan ne gideceğini yazar
@@ -25,7 +25,7 @@ const AYAR = {
   karusel: { dosya: 'kuyruk-karusel.json', gunluk: 1, baslangic: '2026-10-19', kayma: 0 },
 }[TUR];
 if (!AYAR) { console.error('bilinmeyen tür: ' + TUR); process.exit(1); }
-const STATE = process.env.STATE_DOSYA || new URL('./paylasilan.json', import.meta.url).pathname;
+const STATE = process.env.STATE_DOSYA || decodeURIComponent(new URL('./paylasilan.json', import.meta.url).pathname);
 const durum = fs.existsSync(STATE) ? JSON.parse(fs.readFileSync(STATE, 'utf8')) : {};
 durum[TUR] ||= []; durum.kismi ||= {};
 const kaydet = () => fs.writeFileSync(STATE, JSON.stringify(durum, null, 1) + '\n');
@@ -37,6 +37,8 @@ function bugunTR() { return new Date(Date.now() + 3 * 3600e3).toISOString().slic
 // Karusel yalnız Pzt/Çar/Cum (TR) paylaşılır. Kuyruk id bazlı (paylasilan.json) ilerler, tarih bazlı değil:
 // atlanan günde hiçbir kayıt yazılmaz, bu yüzden kuyruk sırası ve öğeler korunur.
 const KARUSEL_GUNLERI = [1, 3, 5]; // 0=Pazar
+// Reel gün aşırı: yalnız Sal/Per/Paz (TR), karuselle aynı güne gelmez. Karar 2026-12-15 (ortanca izlenme 300 eşiği tutmadı).
+const REEL_GUNLERI = [2, 4, 0];
 const haftaGunu = t => new Date(t + 'T00:00:00Z').getUTCDay();
 
 // Her reel/karusel altyazısına hashtag'lerden önce tek bir veli sorusu eklenir (günlere göre döner).
@@ -85,6 +87,9 @@ function icerikSec() {
   if (Date.parse(tarih) < Date.parse(AYAR.baslangic)) return null;
   if (TUR === 'karusel' && !KARUSEL_GUNLERI.includes(haftaGunu(tarih))) {
     console.log(`${tarih} karusel atlandı (yalnız Pzt/Çar/Cum), kuyruk ilerlemedi.`); process.exit(0);
+  }
+  if (TUR === 'reel' && !REEL_GUNLERI.includes(haftaGunu(tarih))) {
+    console.log(`${tarih} reel atlandı (yalnız Sal/Per/Paz), kuyruk ilerlemedi.`); process.exit(0);
   }
   const onceki = durum[TUR].find(k => k.tarih === tarih && k.slot === slot);
   if (onceki) { console.log(`${tarih} ${TUR} slot ${slot} zaten paylaşıldı (${onceki.id}), çıkılıyor.`); process.exit(0); }

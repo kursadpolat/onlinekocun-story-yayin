@@ -3,7 +3,7 @@
 **Düzen notu (2026-11-17):** Karusel yalnız Pzt/Çar/Cum paylaşılır; diğer günlerde tetiklense bile paylaşım ve kuyruk ilerlemesi olmaz (kuyruk id bazlı, paylasilan.json). Aşağıdaki karusel tarihleri eski "her gün" düzenine göre, yalnız sıra gösterir. Reel ve karusel altyazısının sonuna, hashtag'lerden önce, yayın anında günlere göre dönen tek bir veli sorusu eklenir (yayinla.mjs `SORULAR`; altyazı zaten soruyla bitiyorsa eklenmez, 2200 karakter / 30 hashtag aşılırsa eklenmez).
 
 
-Karusel haftada 3 gün (Pazartesi, Çarşamba, Cuma) 13:00 · Reel her gün 20:00 · Hikâye her gün 09:30 / 16:30 / 21:30 (TR). GitHub zamanlayıcısı 5-30 dk gecikebilir.
+Karusel haftada 3 gün (Pazartesi, Çarşamba, Cuma) 13:00 · Reel haftada 3 gün (Salı, Perşembe, Pazar) 20:00 · Hikâye her gün 09:30 / 16:30 / 21:30 (TR). GitHub zamanlayıcısı 5-30 dk gecikebilir.
 
 
 ## Hikâye (190 adet)
@@ -1048,3 +1048,5 @@ Gün aşırı: 20.10'dan itibaren bir yeni (rk*) bir mevcut reel; rk bitince bir
 Not (2026-11-21): reel ve karusel altyazılarına soru sonrası, hashtag öncesi Telegram daveti satırı eklenir (story'ye değil; t.me/onlinekocun zaten varsa veya 2200 aşılırsa eklenmez).
 
 Not (2026-11-27): reel kuyruğu "gerçek an" öne gelecek şekilde yeniden sıralandı (paylaşılan 46 yerinde, sonra A,A,B,A,C deseni; silme yok). Rapor: siralama-2026-11-27.md, yedek: kuyruk-reel.yedek-2026-11-27.json.
+
+Not (2026-12-15): reel her günden Sal/Per/Paz düzenine indi; diğer günlerde tetiklense de paylaşım ve kuyruk ilerlemesi olmaz. Yukarıdaki reel tarihleri bu yüzden geçersizdir, sıra aynıdır.
