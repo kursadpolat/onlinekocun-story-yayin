@@ -590,7 +590,8 @@
       "k/kt05/5.jpg",
       "k/kt05/6.jpg"
     ],
-    "altyazi": "Soruya dalıp denklem kuran öğrenci, soruyu okumamış olma ihtimali yüksektir.\n\nÇözümden önce otuz saniyelik bir kontrol var: ne verilmiş, ne istendi, ne eksik. Bu üç satır olmadan denklem kurulmaz.\n\nKök kelimeyi de atlamak. 'En az' ile 'en çok' aynı soru değildir.\n\nEn çok zorlandığın konu hangisi?\n\nKaydet, boş bir anında aç.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Soruya dalıp denklem kuran öğrenci, soruyu okumamış olma ihtimali yüksektir.\n\nÇözümden önce otuz saniyelik bir kontrol var: ne verilmiş, ne istendi, ne eksik. Bu üç satır olmadan denklem kurulmaz.\n\nKök kelimeyi de atlamak. 'En az' ile 'en çok' aynı soru değildir.\n\nEn çok zorlandığın konu hangisi?\n\nKaydet, boş bir anında aç.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: \"En az sorusunda tüm olanakları denemen gerekir, en çok sorusunda kıyas yeter\" / en az ve en çok sorularının ikisi de aynı yöntemle (tüm durumları incele, uç değeri bul) çözülür; bu ayrım matematiksel"
   },
   {
     "id": "kt06",
@@ -643,7 +644,8 @@
       "k/kt09/5.jpg",
       "k/kt09/6.jpg"
     ],
-    "altyazi": "Motivasyon bir ruh halidir; gelir, geçer. Onun üzerine plan kuramazsın.\n\nPlanın üzerine kurulacak şey minimumdur: en kötü gününde bile yapacağın 10 dakikalık görev. 3 kolay soru, 1 hata kaydı, 1 tekrar.\n\nHedefini değil, asgari görevini yaz. Asgariyi bitiren, büyük hedefi yarıda bırakmaktan iyidir.\n\nKendi hata defterinden bir madde yaz, bakalım tutuyor mu.\n\nKendi hata defterinden bir madde yaz, bakalım tutuyor mu.\n\nSenin en sık hatan hangisi?\n\nProgramı görmek isteyenler alttaki bağlantıya.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Motivasyon bir ruh halidir; gelir, geçer. Onun üzerine plan kuramazsın.\n\nPlanın üzerine kurulacak şey minimumdur: en kötü gününde bile yapacağın 10 dakikalık görev. 3 kolay soru, 1 hata kaydı, 1 tekrar.\n\nHedefini değil, asgari görevini yaz. Asgariyi bitiren, büyük hedefi yarıda bırakmaktan iyidir.\n\nKendi hata defterinden bir madde yaz, bakalım tutuyor mu.\n\nKendi hata defterinden bir madde yaz, bakalım tutuyor mu.\n\nSenin en sık hatan hangisi?\n\nProgramı görmek isteyenler alttaki bağlantıya.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: \"Her gün 10 dakika çalışan öğrenci, iyi günde 3 saat çalışan öğrenciden daha ileri gider. Çünkü arada iki hafta vardır.\" ; \"Yarın sınav ... minimumunu yaz. Onu yapmak zaten yeterli.\" / 10 dk/gün LGS-Y"
   },
   {
     "id": "kt10",
@@ -725,7 +727,8 @@
       "k/ha03/4.jpg",
       "k/ha03/5.jpg"
     ],
-    "altyazi": "Denklem kurma sorularında asıl iş matematik değil, cümleyi okumak. Kim kaç kere, kimden kaç kere, artı mı eksi mi. Üç kelime atlanınca denklem yanlış kuruluyor.\n\nKaç denemede buldun?\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Denklem kurma sorularında asıl iş matematik değil, cümleyi okumak. Kim kaç kere, kimden kaç kere, artı mı eksi mi. Üç kelime atlanınca denklem yanlış kuruluyor.\n\nKaç denemede buldun?\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: \"Ahmet'in yaşı, Mehmet'in yaşının 2 katı fazlasıdır\" / belirsiz: \"2 katı fazlası\" A=2M mi, A=M+2M=3M mü, \"2 katından 5 fazla\" mı? Soru tek denklem vermiyor"
   },
   {
     "id": "ha04",
@@ -902,7 +905,8 @@
       "k/ai02/3.jpg",
       "k/ai02/4.jpg"
     ],
-    "altyazi": "Gece üçte soru çözüyorsun. Öğretmen yok, koç yok, arkadaş yok. Ama asistan var.\n\nSoru sorarsın, cevap alırsın, kalkarsın uyursun.\n\nGünde kaç saat çalışıyorsun?\n\nBunu bir arkadaşına gönder.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Gece üçte soru çözüyorsun. Öğretmen yok, koç yok, arkadaş yok. Ama asistan var.\n\nSoru sorarsın, cevap alırsın, kalkarsın uyursun.\n\nGünde kaç saat çalışıyorsun?\n\nBunu bir arkadaşına gönder.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: slayt 4 \"Ücretsiz pakette de soru çözme var.\" / deneme yalnız 3 gündür; \"ücretsiz paket\" ifadesi ürün kararına aykırı (ücretsiz kademe yok)"
   },
   {
     "id": "ai03",
@@ -946,7 +950,8 @@
       "k/ai06/3.jpg",
       "k/ai06/4.jpg"
     ],
-    "altyazi": "İkisi aynı işi yapmıyor. Koç haftada bir görüşür, sen arada kendi başına kalırsın. Asistan aradaki boşluğu doldurur.\n\nYani asistan koçun yerine geçmez, koçun arasındaki günleri kurtarır.\n\nSence neye ihtiyacın var?\n\nBunu yapabilir misin?\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "İkisi aynı işi yapmıyor. Koç haftada bir görüşür, sen arada kendi başına kalırsın. Asistan aradaki boşluğu doldurur.\n\nYani asistan koçun yerine geçmez, koçun arasındaki günleri kurtarır.\n\nSence neye ihtiyacın var?\n\nBunu yapabilir misin?\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: \"40 saat çalışıyorsan koçluk da asistan da işe yaramaz, programın yanlıştır. 10 saat çalışıyorsan ikisi de fark yaratır.\" / haftada 40 saat YKS/LGS öğrencisi için olağandışı değil; \"program yanlıştır\""
   },
   {
     "id": "ai07",
@@ -1012,7 +1017,8 @@
       "k/ai24/3.jpg",
       "k/ai24/4.jpg"
     ],
-    "altyazi": "Fotoğraftan çözüm her soruda çalışmaz. Çalışmayan yerleri bilmek, çalışan yerleri değerli kılar.\n\nBunları baştan söylemek daha dürüst.\n\nKökü bulamadığın soru oldu mu?\n\nTakıldığın yer varsa yaz bana.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Fotoğraftan çözüm her soruda çalışmaz. Çalışmayan yerleri bilmek, çalışan yerleri değerli kılar.\n\nBunları baştan söylemek daha dürüst.\n\nKökü bulamadığın soru oldu mu?\n\nTakıldığın yer varsa yaz bana.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: slayt 1 \"Çizim / Şema ... fotoğraf çözemez\" ; slayt 2 \"Çizimli geometri sorusu\" ÇEKEBİLİRSİN, \"Şema veya grafik var\" YAZMALI / iki slayt birbiriyle çelişiyor (çizimli sorular hem çözülemez hem çekileb"
   },
   {
     "id": "ai25",
@@ -1023,7 +1029,8 @@
       "k/ai25/3.jpg",
       "k/ai25/4.jpg"
     ],
-    "altyazi": "Hata analizi iki biçimde olur: sen biriktirirsin ya da sistem senin yerine toplar.\n\nElle yaparsan hareketsiz kalırsın. Otomatik toplarsa hiç kaçırmazsın.\n\nHata defteri tutuyor musun?\n\nBu işine yaradı mı?\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Hata analizi iki biçimde olur: sen biriktirirsin ya da sistem senin yerine toplar.\n\nElle yaparsan hareketsiz kalırsın. Otomatik toplarsa hiç kaçırmazsın.\n\nHata defteri tutuyor musun?\n\nBu işine yaradı mı?\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: slayt 1 \"Hatayı kendin kaydeden öğrenci ikinci hatayı genelde tekrarlar.\" / mesaja göre \"kaydetmeyen öğrenci hatayı tekrarlar\" olmalı; ters yazılmış"
   },
   {
     "id": "ai26",
@@ -1756,7 +1763,8 @@
       "k/hk01/6.jpg",
       "k/hk01/7.jpg"
     ],
-    "altyazi": "Matematikte net kaybı genelde bilgiden değil, beş rutin hatadan olur.\n\nBu beşini düzeltmeden konu çalışmak, hep aynı yerde su kaybetmek demektir.\n\nHangisini sen yapıyorsun?\n\nYoruma bir, merak ettim.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Matematikte net kaybı genelde bilgiden değil, beş rutin hatadan olur.\n\nBu beşini düzeltmeden konu çalışmak, hep aynı yerde su kaybetmek demektir.\n\nHangisini sen yapıyorsun?\n\nYoruma bir, merak ettim.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: slayt 5 \"Bölmeyi ters çevirip çarp, sonra tekrar ters çevir.\" ; slayt 3 \"Karekök alırken değeri ve kökü ayrı yaz. İşaret atladığında sonuç doğru olsa bile yöntemin yanlış\" ; slayt 4 \"iki tarafı da eşi"
   },
   {
     "id": "hk02",
@@ -1768,7 +1776,8 @@
       "k/hk02/4.jpg",
       "k/hk02/5.jpg"
     ],
-    "altyazi": "Türkçede net kaybı genelde okuma hatasından olur.\n\nParagrafta 10 soru, 3'ü dikkat gerektirir. 7'si okumakla çözülür.\n\nO 3'ü kaçırıyorsan sorun okuma hızında değil, okuma alışkanlığında.\n\nBunu kaydet, sonra çözümlere bak.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Türkçede net kaybı genelde okuma hatasından olur.\n\nParagrafta 10 soru, 3'ü dikkat gerektirir. 7'si okumakla çözülür.\n\nO 3'ü kaçırıyorsan sorun okuma hızında değil, okuma alışkanlığında.\n\nBunu kaydet, sonra çözümlere bak.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: slayt 3 \"Cevap metnin sonundadır.\" ; altyazı \"Paragrafta 10 soru, 3'ü dikkat gerektirir. 7'si okumakla çözülür.\" / paragraf sorularında cevap metnin her yerinde olabilir; 3/7 oranı kaynaksız (uydurma)"
   },
   {
     "id": "hk03",
@@ -2280,7 +2289,8 @@
       "k/ka01/4.jpg",
       "k/ka01/5.jpg"
     ],
-    "altyazi": "Saat arttı, net düştü. Bu sık olur ve fark edilmez.\n\nSüre uzadıkça hata sayısı artar. Net, iki sayının farkıdır: kaç net yapabilirsin, kaç yaptın.\n\nSenin saatin kaç, netin kaç?\n\nKaydet, telefonunda dursun.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Saat arttı, net düştü. Bu sık olur ve fark edilmez.\n\nSüre uzadıkça hata sayısı artar. Net, iki sayının farkıdır: kaç net yapabilirsin, kaç yaptın.\n\nSenin saatin kaç, netin kaç?\n\nKaydet, telefonunda dursun.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: slayt 2 \"Saat 5 saat arttı\" ; slayt 4 \"4 saatte 100 soru, 6 saatte 60 soru - ikinci grup daha verimli\" ; altyazı \"Net, iki sayının farkıdır: kaç net yapabilirsin, kaç yaptın.\" / 4 saat ile 6 saat aras"
   },
   {
     "id": "ka02",
@@ -2329,7 +2339,8 @@
       "k/kn02/4.jpg",
       "k/kn02/5.jpg"
     ],
-    "altyazi": "Bir hatayı iki kez yapmak tesadüftür. Üçüncü kez yapmak artık tesadüf değil; o an bir karar vermişsindir.\n\nÇoğu öğrenci hatasını not etmez. Not etmeyen hatayı tekrarlayan öğrenci, kendi kendine ceza veriyor.\n\nBu haftanın notu tek cümle: hatanın adını bil. Adını bilmediğin hatayı düzeltemezsin.\n\nSon denemede hangisini tekrarladın?\n\nBunu story’ine at.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Bir hatayı iki kez yapmak tesadüftür. Üçüncü kez yapmak artık tesadüf değil; o an bir karar vermişsindir.\n\nÇoğu öğrenci hatasını not etmez. Not etmeyen hatayı tekrarlayan öğrenci, kendi kendine ceza veriyor.\n\nBu haftanın notu tek cümle: hatanın adını bil. Adını bilmediğin hatayı düzeltemezsin.\n\nSon denemede hangisini tekrarladın?\n\nBunu story’ine at.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: altyazı \"Üçüncü kez yapmak artık tesadüf değil; o an bir karar vermişsindir.\" ; \"kendi kendine ceza veriyor\" ; slayt 1 \"ilk ikisi şans. Üçüncüsü bir alışkanlık.\" / hata tekrarı bilinçli karar değil; ç"
   },
   {
     "id": "kn03",
@@ -2413,7 +2424,8 @@
       "k/kn09/4.jpg",
       "k/kn09/5.jpg"
     ],
-    "altyazi": "İlk soruda takılmak, sınavın geri kalanını çalışamamak demektir. Çoğu öğrencinin kaybettiği yer burasıdır.\n\nKural kısa: kolay görünen sorudan başla, ama kolay olmayan ilk soruda değil. Sıralama bir cesaret meselesi değil, zaman meselesidir.\n\nBoş bırakmak kayıp değil. Üstünde düşünmek kayıptır.\n\nBu soruda sende ne durdu?\n\nKonu bitmeden yeni geliyor, takipte kal.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "İlk soruda takılmak, sınavın geri kalanını çalışamamak demektir. Çoğu öğrencinin kaybettiği yer burasıdır.\n\nKural kısa: kolay görünen sorudan başla, ama kolay olmayan ilk soruda değil. Sıralama bir cesaret meselesi değil, zaman meselesidir.\n\nBoş bırakmak kayıp değil. Üstünde düşünmek kayıptır.\n\nBu soruda sende ne durdu?\n\nKonu bitmeden yeni geliyor, takipte kal.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: slayt 2 \"1 soruya 5 dakika = 20 soruya eşdeğer zaman kaybı.\" ; slayt 3 \"Tüm soruları birer dakikalık gözle tara ... Bu tur 10 dakika sürer\" / 5 dk = 300 sn, soru başı 67-120 sn olduğundan 3-4 soru ede"
   },
   {
     "id": "kn10",
@@ -2437,7 +2449,8 @@
       "k/kn11/4.jpg",
       "k/kn11/5.jpg"
     ],
-    "altyazi": "Zor olduğu için atladığın konu, seninle sınavda mutlaka buluşacak. Kötü tarafı şu: atladığın konu, bildiğin konuların da dibini sarsar.\n\nÖğrenci zor konuyu atlayıp kolay konuda ustalaşınca kendini iyi hisseder. Bu his, tam da eksik olduğun yeri gizler.\n\nBugün atladığın konuyu yaz. En az bir cümle. Sonra ona dön.\n\nSen bunu daha önce denedin mi?\n\nÇocuğun sana ne sordu? Yoruma yaz.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Zor olduğu için atladığın konu, seninle sınavda mutlaka buluşacak. Kötü tarafı şu: atladığın konu, bildiğin konuların da dibini sarsar.\n\nÖğrenci zor konuyu atlayıp kolay konuda ustalaşınca kendini iyi hisseder. Bu his, tam da eksik olduğun yeri gizler.\n\nBugün atladığın konuyu yaz. En az bir cümle. Sonra ona dön.\n\nSen bunu daha önce denedin mi?\n\nÇocuğun sana ne sordu? Yoruma yaz.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: slayt 2 \"sınavda zor olanlar puanı belirler; kolay olanlar sadece boş doldurulur ... Kolay soru: emniyet. Zor soru: puan.\" ; slayt 4 \"Ayda on dört konu; günde bir kovuk yol, bir büyük yol.\" / LGS ve Y"
   },
   {
     "id": "kn12",
@@ -2848,7 +2861,8 @@
       "k/ld01/6.jpg",
       "k/ld01/7.jpg"
     ],
-    "altyazi": "Sözcükte anlam sorusu, kelimenin cümledeki işini bulmakla çözülür. Aynı kelime farklı cümlede farklı anlama gelir; tek yapman gereken anlamı bağlamdan okumak.\n\nBu paragrafı sesli okuyup dener misin?\n\nKaydet, bu hafta tekrar et.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Sözcükte anlam sorusu, kelimenin cümledeki işini bulmakla çözülür. Aynı kelime farklı cümlede farklı anlama gelir; tek yapman gereken anlamı bağlamdan okumak.\n\nBu paragrafı sesli okuyup dener misin?\n\nKaydet, bu hafta tekrar et.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: slayt 3 \"\"AĞZINI BOZMAK\" = USULÜNE AYKIRI DAVRANMAK\" ; slayt 5 \"-e, -a, -de; bağlaç ki; soru eki mI\" / TDK'ye göre \"ağzını bozmak\" kaba/çirkin söz söylemek, küfretmek (ikinci anlam: yemekten sonra ağı"
   },
   {
     "id": "ld03",
@@ -2862,7 +2876,8 @@
       "k/ld03/6.jpg",
       "k/ld03/7.jpg"
     ],
-    "altyazi": "Parçada anlam sorusu bir okuma hızı değil, sıralama işidir. İlk cümle konuyu açar, gelişen cümleler ilerletir, son cümle hükmünü verir.\n\nAna fikri tek cümleyle yazabilir misin?\n\nBağlantı bio’da, 3 gün ücretsiz.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Parçada anlam sorusu bir okuma hızı değil, sıralama işidir. İlk cümle konuyu açar, gelişen cümleler ilerletir, son cümle hükmünü verir.\n\nAna fikri tek cümleyle yazabilir misin?\n\nBağlantı bio’da, 3 gün ücretsiz.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: slayt 7 \"Hikâye ile masal arasındaki temel fark hangisidir? A) Hikâyede olaylar sırayla anlatılır B) Hikâyede merkezde bir kişi vardır C) Masalda bir ders verilir\" ; slayt 5 \"MASAL: SIRALI OLAY + DERS"
   },
   {
     "id": "ld05",
@@ -2876,7 +2891,8 @@
       "k/ld05/6.jpg",
       "k/ld05/7.jpg"
     ],
-    "altyazi": "Fen bilgisinin büyük bölümü iki formüle bağlıdır: net kuvvet ve Ohm bağıntısı. Bu iki formülü ve birimleri doğru kullanmayı bilmek, soruların çoğunu çözdürür.\n\nKelime sayısını kontrol ediyor musun?\n\nBu paragrafta kaç soru çözebildin? Yoruma yaz.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Fen bilgisinin büyük bölümü iki formüle bağlıdır: net kuvvet ve Ohm bağıntısı. Bu iki formülü ve birimleri doğru kullanmayı bilmek, soruların çoğunu çözdürür.\n\nKelime sayısını kontrol ediyor musun?\n\nBu paragrafta kaç soru çözebildin? Yoruma yaz.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: altyazı \"Fen bilgisinin büyük bölümü iki formüle bağlıdır: net kuvvet ve Ohm bağıntısı ... soruların çoğunu çözdürür\" ; slayt 4 \"36 km/s = 10 m/s\" / LGS fen müfredatı iki formüle indirgenemez (DNA, ba"
   },
   {
     "id": "ld07",
@@ -2890,7 +2906,8 @@
       "k/ld07/6.jpg",
       "k/ld07/7.jpg"
     ],
-    "altyazi": "Bu üç konu birbirine bağlı: hücre yapısı, bitkide madde taşınması ve fotosentez. Tabloları ezberlemek yerine çizim yapmak, soruda tanımanı sağlar.\n\nBu soruyu okuyunca ilk ne hissettin?\n\nStory’ine at, kim çözebilir?\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Bu üç konu birbirine bağlı: hücre yapısı, bitkide madde taşınması ve fotosentez. Tabloları ezberlemek yerine çizim yapmak, soruda tanımanı sağlar.\n\nBu soruyu okuyunca ilk ne hissettin?\n\nStory’ine at, kim çözebilir?\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: slayt 4 \"Hazır doku ile aşağı taşınır\" ; slayt 3 \"Sadece bitkide: duvar, koful, kloroplast\" ; slayt 3 başlığı \"Bitki hücresi, hayvan hücresinden kalındır\" / besin taşıyan doku soymuk (floem) borusudur"
   },
   {
     "id": "ld09",
@@ -3206,7 +3223,8 @@
       "k/lgs-m22/5.jpg",
       "k/lgs-m22/6.jpg"
     ],
-    "altyazi": "Bölünebilme testleri uzun işlem yapmadan cevap verir. Üçü de basamaklarla çalışır.\n\n3'ün katı için basamaklar toplanır ve toplam 3'ün katı olmalıdır. 4 507 için 4 + 5 + 0 + 7 = 16 çıkar. 16, 3'ün katı olmadığından sayı 3'e bölünmez.\n\n9'un katı aynı mantıkla çalışır, ama eşik 9'dur. Toplam 9, 18, 27 gibi değerlerde olmalıdır.\n\n11'in katı ise farklıdır. Basamaklar tek ve çift konuma ayrılır, tek konumdakilerin toplamından çift konumdakilerin toplamı çıkarılır. Fark 11'in katı olmalıdır. 1 3 − 2 4 için fark 4 + 3 − 2 − 4 = 1 olur, yani bölünmez.\n\nKural şu: sayının kendisiyle işlem yapmadan önce bu testleri dene. 7 haneli bir sayıda bölme denemesi yapmak, basamak toplamından çok daha uzun sürer.\n\nBu üç test, uzun bir bölme denemesini gereksiz kılar ve bölme hatasını erken yakalar.\n\nTesti geçmek, sayının bölünebileceğini gösterir; geçmemek bölülemeyeceğini. Yani gerekli koşuldur, yeterli koşul değildir.\n\nBu gönderiyi kaydet. Bu hafta karşına çıkan uzun sayılarda önce bu üç testi uygula. Gereksiz işlem adımını kendiliğinden bırakacaksın.\n\nÖnce ne yazdın, sonra ne yaptın?\n\nBu tür sorular kaç taneydi? Yoruma yaz.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Bölünebilme testleri uzun işlem yapmadan cevap verir. Üçü de basamaklarla çalışır.\n\n3'ün katı için basamaklar toplanır ve toplam 3'ün katı olmalıdır. 4 507 için 4 + 5 + 0 + 7 = 16 çıkar. 16, 3'ün katı olmadığından sayı 3'e bölünmez.\n\n9'un katı aynı mantıkla çalışır, ama eşik 9'dur. Toplam 9, 18, 27 gibi değerlerde olmalıdır.\n\n11'in katı ise farklıdır. Basamaklar tek ve çift konuma ayrılır, tek konumdakilerin toplamından çift konumdakilerin toplamı çıkarılır. Fark 11'in katı olmalıdır. 1 3 − 2 4 için fark 4 + 3 − 2 − 4 = 1 olur, yani bölünmez.\n\nKural şu: sayının kendisiyle işlem yapmadan önce bu testleri dene. 7 haneli bir sayıda bölme denemesi yapmak, basamak toplamından çok daha uzun sürer.\n\nBu üç test, uzun bir bölme denemesini gereksiz kılar ve bölme hatasını erken yakalar.\n\nTesti geçmek, sayının bölünebileceğini gösterir; geçmemek bölülemeyeceğini. Yani gerekli koşuldur, yeterli koşul değildir.\n\nBu gönderiyi kaydet. Bu hafta karşına çıkan uzun sayılarda önce bu üç testi uygula. Gereksiz işlem adımını kendiliğinden bırakacaksın.\n\nÖnce ne yazdın, sonra ne yaptın?\n\nBu tür sorular kaç taneydi? Yoruma yaz.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: altyazı \"Yani gerekli koşuldur, yeterli koşul değildir.\" ; slayt 5 \"7 gün ücretsiz dene\" ; altyazı \"1 3 − 2 4 için fark 4 + 3 − 2 − 4 = 1\" ve slayt 4 \"(1 + 3) - (2 + 4) = -2\" / 3, 9, 11 bölünebilme ku"
   },
   {
     "id": "lgs-m23",
@@ -3613,7 +3631,8 @@
       "k/lm03/6.jpg",
       "k/lm03/7.jpg"
     ],
-    "altyazi": "Kareköklüde iki kural var, ikisi de yanlış bilinen biçimde kullanılıyor: kök toplama ve kök çarpma. Doğru sırayı bilmek, sorunun yarısını bitirmek demek.\n\nŞıkkı seçerken neye dikkat ettin?\n\nBunu kaydet, yanına koy.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Kareköklüde iki kural var, ikisi de yanlış bilinen biçimde kullanılıyor: kök toplama ve kök çarpma. Doğru sırayı bilmek, sorunun yarısını bitirmek demek.\n\nŞıkkı seçerken neye dikkat ettin?\n\nBunu kaydet, yanına koy.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: slayt 6 \"LGS'de tam kare olmayan kökler neredeyse hiç sorulmaz.\" / LGS'de karekökün sayı doğrusunda yeri, ondalık gösterim ve kareköklü ifade işlemleri (ör. √48 = 4√3) tam kare olmayan köklerle yapılı"
   },
   {
     "id": "lm05",
@@ -3670,7 +3689,8 @@
       "k/lm11/7.jpg",
       "k/lm11/8.jpg"
     ],
-    "altyazi": "Üç konu tek arada sorulur ve hep aynı üç sayıya dayanır: 180 ve 360. Bu iki sayıyı ve üçgen eşitsizliğini bilmek, şekil sorularının çoğunu bitirir.\n\nSana bu konuda zor geliyor mu?\n\nProgramı görmek isteyenler bağlantıya, bio’da.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Üç konu tek arada sorulur ve hep aynı üç sayıya dayanır: 180 ve 360. Bu iki sayıyı ve üçgen eşitsizliğini bilmek, şekil sorularının çoğunu bitirir.\n\nSana bu konuda zor geliyor mu?\n\nProgramı görmek isteyenler bağlantıya, bio’da.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: slayt 3 \"Paralel doğrularda iki yön var: iç yönlü ayrık açılar toplamı 180°, dönüşsel açı 360°'dir.\" / paralel doğrularda iç ters ve yöndeş açılar eşit, karşı durumlu açılar toplamı 180°'dir; \"dönüşse"
   },
   {
     "id": "met-a01",
@@ -4074,7 +4094,8 @@
       "k/nk03/3.jpg",
       "k/nk03/4.jpg"
     ],
-    "altyazi": "Denemede 10 dakika, LGS'de 2-3 soruya denk. YKS'de daha fazla. Bu 10 dakika genellikle ilk yarım saatte harcanıyor.\n\nİlk yarım saatte acele etmek, son yarım saatte sıkışmak demek.\n\nSürenin ilk yarısında kaç soru çözüyorsun?\n\nKaydet, motivasyon düştüğünde aç.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #yks2027 #ykshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Denemede 10 dakika, LGS'de 2-3 soruya denk. YKS'de daha fazla. Bu 10 dakika genellikle ilk yarım saatte harcanıyor.\n\nİlk yarım saatte acele etmek, son yarım saatte sıkışmak demek.\n\nSürenin ilk yarısında kaç soru çözüyorsun?\n\nKaydet, motivasyon düştüğünde aç.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #yks2027 #ykshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: altyazı \"Denemede 10 dakika, LGS'de 2-3 soruya denk.\" ; altyazı \"Bu 10 dakika genellikle ilk yarım saatte harcanıyor\" ve slayt 1 \"Süre kaybının büyük kısmı başta değil, ortada birikir\" / LGS sözel 75 "
   },
   {
     "id": "nk04",
@@ -4096,7 +4117,8 @@
       "k/nk05/3.jpg",
       "k/nk05/4.jpg"
     ],
-    "altyazi": "Denemelerde boş kalan soruların neredeyse tamamı dışında değil içeridedir. Yani okuyamamışsın, çözememişsin değil — hızlı geçmişsin.\n\nŞıkları okumadan cevaplamak en sık yapılan ve en sık geri dönen hatadır.\n\nŞıkları okuyor musun?\n\nBu hatayı yapan kaç kişi var? Yoruma yaz.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Denemelerde boş kalan soruların neredeyse tamamı dışında değil içeridedir. Yani okuyamamışsın, çözememişsin değil — hızlı geçmişsin.\n\nŞıkları okumadan cevaplamak en sık yapılan ve en sık geri dönen hatadır.\n\nŞıkları okuyor musun?\n\nBu hatayı yapan kaç kişi var? Yoruma yaz.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: slayt 3 \"A cevabı ilk bulduğunda hemen işaretleme. Çoğu zaman B veya C'dir\" ; altyazı \"boş kalan soruların neredeyse tamamı dışında değil içeridedir\" / cevap dağılımı hakkında dayanak yok; seçenek kon"
   },
   {
     "id": "nk06",
@@ -4580,7 +4602,8 @@
       "k/okl-a14/4.jpg",
       "k/okl-a14/5.jpg"
     ],
-    "altyazi": "Sınava üç gün kaldığında en yaygın hata, en çok iş yapılan hatadır.\n\nÇocuk kalan üç günü son şansı sanır. Tüm konuları baştan okumak, üç tam deneme çözmek ya da yeni bir soru banku almak, sınav yılında en sık tercih edilen üç seçenektir.\n\nHiçbiri işe yaramaz.\n\nBaştan okuma, üç günde tamamlanmaz. Üç tam deneme, kaybın yerini göstermez, yalnızca sayı çoğaltır. Yeni soru banku ise henüz alışılmamış bir yöntemdir.\n\nHata defteri farklıdır. Çünkü o, kaybın nerede olduğunu zaten gösteren listedir.\n\nSon üç günün programı basittir. Birinci gün defterin yarısı, ikinci gün kalan yarısı, üçüncü gün yalnızca 20 dakika gözden geçirme ve erken uyku. Günlük çalışma 90 dakikayı geçmez.\n\nBu programı bugün yazın. Yazılmayan son üç gün, kendiliğinden geçer.\n\nCevabınızı yorumlarda yazın. Doğru cevap B'dir, ama hata defteriniz şu an boşsa bu bilgi yarın işe yarar.\n\nHata defterine bugün ilk beş satırı yazın.\n\nProgramı bugün yazın.\n\nArkadaşına at, birlikte yapalım.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Sınava üç gün kaldığında en yaygın hata, en çok iş yapılan hatadır.\n\nÇocuk kalan üç günü son şansı sanır. Tüm konuları baştan okumak, üç tam deneme çözmek ya da yeni bir soru banku almak, sınav yılında en sık tercih edilen üç seçenektir.\n\nHiçbiri işe yaramaz.\n\nBaştan okuma, üç günde tamamlanmaz. Üç tam deneme, kaybın yerini göstermez, yalnızca sayı çoğaltır. Yeni soru banku ise henüz alışılmamış bir yöntemdir.\n\nHata defteri farklıdır. Çünkü o, kaybın nerede olduğunu zaten gösteren listedir.\n\nSon üç günün programı basittir. Birinci gün defterin yarısı, ikinci gün kalan yarısı, üçüncü gün yalnızca 20 dakika gözden geçirme ve erken uyku. Günlük çalışma 90 dakikayı geçmez.\n\nBu programı bugün yazın. Yazılmayan son üç gün, kendiliğinden geçer.\n\nCevabınızı yorumlarda yazın. Doğru cevap B'dir, ama hata defteriniz şu an boşsa bu bilgi yarın işe yarar.\n\nHata defterine bugün ilk beş satırı yazın.\n\nProgramı bugün yazın.\n\nArkadaşına at, birlikte yapalım.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: altyazı \"Doğru cevap B'dir\" / slaytta doğru cevap C (hata defterini tekrar et), B \"üç tam deneme çöz\""
   },
   {
     "id": "okl-a15",
@@ -7633,6 +7656,7 @@
       "k/ym07/6.jpg",
       "k/ym07/7.jpg"
     ],
-    "altyazi": "Edebiyat dönemleri sorusu yazar adından çok dönemin özelliklerinden sorar. Felsefede ise üç alanı ve iki temel düşünürün fikrini bilmek yeterlidir.\n\nYoruma yaz, ne düşündün.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu"
+    "altyazi": "Edebiyat dönemleri sorusu yazar adından çok dönemin özelliklerinden sorar. Felsefede ise üç alanı ve iki temel düşünürün fikrini bilmek yeterlidir.\n\nYoruma yaz, ne düşündün.\n\nSana uygun haftalık programı birlikte kurmak istersen DM'e PROGRAM yaz.\n\n#onlinekocun #lgs2027 #lgshazirlik #derscalisma #ogrencikocu",
+    "beklet": "Bilgi denetimi: slayt 2 ve slayt 7 \"Servet-i Fünun'da dil ağırlaşır, argo ve kapalı anlatım yaygınlaşır\" / \"Kapalı ve ağır dil, argo kullanımı ve sanatçılara yönelme\" ; slayt 5 \"Kant: bilgi ancak deneyimle mümkündür\""
   }
 ]
