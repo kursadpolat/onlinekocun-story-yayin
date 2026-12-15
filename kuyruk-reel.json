@@ -517,6 +517,20 @@
   "kapak": "r/ga09/k.jpg"
  },
  {
+  "id": "ga08",
+  "baslik": "Üçüncü denemede yine yanlış",
+  "video": "r/ga08/v.mp4",
+  "altyazi": "Çözümü okuyunca her soru kolay görünür.\nYanlışları Tekrar Çöz, daha önce sorulan soruyu çözümü kapalı getiriyor: önce kâğıt kalem, sonra cevap.\nÇözemediğini kendisi işaretliyor, eksik konu ortaya çıkıyor.\nonlinekocun.com (link profilde)\n\nÇocuğunuzun dönüp dolaşıp takıldığı konu hangisi?\n\n#onlinekocun #lgs #yanlışdefteri #matematik #veli",
+  "kapak": "r/ga08/k.jpg"
+ },
+ {
+  "id": "ga10",
+  "baslik": "Hata hangi satırda",
+  "video": "r/ga10/v.mp4",
+  "altyazi": "5x − 3(x − 2) = 14. Kurulum tamam, yine de x yanlış çıkmış.\nÇözümünün fotoğrafını yüklüyor, hangi satırda koptuğu işaretleniyor: eksi, parantezdeki ikiye dağılmamış.\nYazıyı okuyamazsa ya da hatadan emin olamazsa bunu söylüyor.\nonlinekocun.com (link profilde)\n\nSiz kâğıtta hatayı ilk bakışta gördünüz mü?\n\n#onlinekocun #matematik #denklemler #lgs #veli",
+  "kapak": "r/ga10/k.jpg"
+ },
+ {
   "id": "rk41",
   "baslik": "Podcast 916",
   "video": "r/rk41/v.mp4",
