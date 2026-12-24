@@ -577,14 +577,6 @@
   "kapak": "r/rk44/k.jpg"
  },
  {
-  "id": "veli-r03",
-  "baslik": "Çocukla birlikte ders çalışma",
-  "video": "r/veli-r03/v.mp4",
-  "altyazi": "“Sen de benimle ders çalışır mısın?” sorusu, velilerin en çok zorlandığı isteklerden biri.\n\nBazen işe yarar, bazen tam tersini yapar. Fark, iki şeye bağlı: masada senin de okuduğun bir şey var mı ve telefonun nerede duruyor.\n\nBirlikte çalışma ancak sen de çalışıyorsan işe yarar. Sen koltuğunda telefonla oturup “çalış” diyorsan, verilen mesaj nettir: bu iş senin için değil. Çocuk bunu ilk seansta anlar.\n\nÜç kural işe yarar:\n\nTelefon masada olmaz. Sadece senin telefonun değil, ikisinin de telefonu başka yerde durmalı.\n\nSüre önceden söylenmelidir. 40 dakika birlikte, sonra ayrı çalışma. Süre bittiğinde birlikte çalışma da biter.\n\nSoru sorulur, cevap tamamlatılmaz. “Sen ne okudun?” diye sorarsan, anlatmak zorunda kalır. Tamamlatırsan anlatma ihtiyacı doğmaz.\n\nOnlineKoçun'da birlikte çalışma saatleri ayrı görünür. Veliye giden canlı rapor, aynı masada oturmadan da ilerlemeyi gösterir.\n\n3 gün ücretsiz dene.\n\nAldığın karşılık ne oldu?\n\nArkadaşına at, aynı soru onda da var mı?\n\nÇocuğunuzun çalışmasını, denemelerini ve eksik konularını günlük takip etmek isterseniz DM'e DEMO yazın, örnek veli raporunu gönderelim.\n\n#onlinekocun #lgs2027 #lgshazirlik #velirehberi #ogrencikocu",
-  "kapak": "r/veli-r03/k.jpg",
-  "beklet": "\"Birlikte çalışma saatleri ayrı görünür\" özelliği canlı kodda yok, metin bozuk; video ve metin düzeltilecek (24.12)"
- },
- {
   "id": "veli-r05",
   "baslik": "“Ben çalışmıyorum” cümlesine cevap",
   "video": "r/veli-r05/v.mp4",
@@ -655,14 +647,6 @@
   "kapak": "r/rk52/k.jpg"
  },
  {
-  "id": "rk55",
-  "baslik": "Tur 916",
-  "video": "r/rk55/v.mp4",
-  "altyazi": "30 saniyelik tur: günlük plan, takıldığın soru, deneme analizi, veli raporu ve koçundan mesaj. Hepsi tek uygulamada.\n\nOnlineKoçun: onlinekocun.com (link profilde)\n#lgs #yks #onlinekoçun #eğitimteknolojisi",
-  "kapak": "r/rk55/k.jpg",
-  "beklet": "LGS'de 74,25 net olamaz; \"2,5 net var\" kayıp anlamına geliyor; video düzeltilecek (24.12)"
- },
- {
   "id": "ar10",
   "baslik": "Günde 15 kelime yeter",
   "video": "r/ar10/v.mp4",
@@ -703,14 +687,6 @@
   "beklet": "Görselde '7 gün ücretsiz' yazıyor; deneme 3 gün"
  },
  {
-  "id": "rd03",
-  "baslik": "Netin neden artmıyor",
-  "video": "r/rd03/v.mp4",
-  "altyazi": "Netin neden artmıyor? Sorun az çalışmak değil, nerede kaybettiğini bilmemek. Hata haritan her denemeyi kazanım kazanım çıkarır.\n\nOnlineKoçun: onlinekocun.com (link profilde)\n#lgs #yks #deneme #onlinekoçun",
-  "kapak": "r/rd03/k.jpg",
-  "beklet": "Kapak yarım; anlatılan iki analiz canlı kodda yok; video düzeltilecek (24.12)"
- },
- {
   "id": "ar14",
   "baslik": "Gece çalışmak işe yaramaz",
   "video": "r/ar14/v.mp4",
@@ -738,6 +714,27 @@
   "video": "r/rd06/v.mp4",
   "altyazi": "Bugün hiç motivasyonun yok mu? Herkesin olur böyle günleri. Yapay zekâ koçuna yaz, bugüne özel küçük bir plan çıkarsın: yirmi beş dakika, on soru.\n\nOnlineKoçun: onlinekocun.com (link profilde)\n#lgs #yks #motivasyon #onlinekoçun",
   "kapak": "r/rd06/k.jpg"
+ },
+ {
+  "id": "rd03",
+  "baslik": "Netin neden artmıyor",
+  "video": "r/rd03/v.mp4",
+  "altyazi": "Netin neden artmıyor? Sorun az çalışmak değil, nerede kaybettiğini bilmemek. Yanlışlarını nedenine göre işaretle: bilgi mi, dikkat mi, süre mi? Eklediğin her denemede hangi konuda zorlandığını gör.\n\nOnlineKoçun: onlinekocun.com (link profilde)\n#lgs #yks #deneme #onlinekoçun",
+  "kapak": "r/rd03/k.jpg"
+ },
+ {
+  "id": "rk55",
+  "baslik": "Tur 916",
+  "video": "r/rk55/v.mp4",
+  "altyazi": "30 saniyelik tur: günlük plan, takıldığın soru, deneme analizi, veli raporu ve koçundan mesaj. Hepsi tek uygulamada.\n\nOnlineKoçun: onlinekocun.com (link profilde)\n#lgs #yks #onlinekoçun #eğitimteknolojisi",
+  "kapak": "r/rk55/k.jpg"
+ },
+ {
+  "id": "veli-r03",
+  "baslik": "Çocukla birlikte ders çalışma",
+  "video": "r/veli-r03/v.mp4",
+  "altyazi": "“Benimle ders çalışır mısın?” sorusu, velileri en çok zorlayan isteklerden biri.\n\nBirlikte çalışmak bazen işe yarar, bazen ters teper. Fark iki şeyde: masada sizin de okuduğunuz bir şey var mı ve telefonlar nerede?\n\nSiz koltukta telefona bakarken “çalış” derseniz, çocuk bunun önemli olmadığını düşünür.\n\nÜç kural:\n\nTelefonlar masada durmaz; sizinki de, onunki de.\n\nSüre baştan bellidir: 40 dakika birlikte, sonra ayrı çalışma.\n\nSoru sorun, cevabı siz tamamlamayın. “Bugün ne çalıştın?” deyin ve anlatmasını bekleyin.\n\nOnlineKoçun'un veli raporu, aynı masada oturmadığınız günlerde de ilerlemeyi gösterir.\n\n3 gün ücretsiz dene.\n\nAldığın karşılık ne oldu?\n\nArkadaşına at, aynı soru onda da var mı?\n\nÇocuğunuzun çalışmasını, denemelerini ve eksik konularını günlük takip etmek isterseniz DM'e DEMO yazın, örnek veli raporunu gönderelim.\n\n#onlinekocun #lgs2027 #lgshazirlik #velirehberi #ogrencikocu",
+  "kapak": "r/veli-r03/k.jpg"
  },
  {
   "id": "ar15",
